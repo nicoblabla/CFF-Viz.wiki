@@ -1,3 +1,21 @@
+# Gestion de projet
+***(En gros les points qu'il nous a demandé de remplir sur Moodle.)***
+
+|Tâches|Détails *(Facultatif)*|Fait ?|
+|------|----------------------|------|
+|1. Public cible|| ❌ |
+|2. Intention/objectif|| ❌ |
+|3. Choix des données|| ❌ |
+|4. Descriptif du projet|| ❌ |
+
+# Mise en pratique des concepts vus en cours
+***(Car on va devoir justifier de tout ce qu'on implémente.)***
+
+|Concepts|Détails *(Facultatif)*|Fait ?|
+|--------|----------------------|------|
+|Public cible clairement défini|| ❌ |
+|Intention/objectif clairement défini|| ❌ |
+|Choix des données|| ❌ |
 
 Peut-être faire qqch basée sur ce modèle ?
 
