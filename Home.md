@@ -24,10 +24,12 @@ Le travail sera organisé de la manière suivante :
   + Définition de l'intention/objectif du projet
   + Sélection du set de données
   + Rapide état de l'art pour **s'inspirer** et **avoir une idée de ce qu'il est possible de faire**
+  + Décider de la façon exacte dont les données seront représentées :
+     - *Exemple :* Montrer les retards jour après jour, ou avec moyenne sur une semaine/un mois, tout d'un coup, ... ?
 
 - Conception :
+  + **Déjà réfléchir intensément à la mise en place des concepts vus en classe**
   + Réalisation des différentes maquettes UI
-  + Déjà réfléchir intensément à la mise en place des concepts vus en classe
   + Répartition du travail entre les membres du groupes
 
 * Implémentation : 
