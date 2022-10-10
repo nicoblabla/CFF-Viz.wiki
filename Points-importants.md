@@ -1,3 +1,5 @@
+**(Juste une page pour passer en revu à la fin du projet les points importants à ne pas rater et qui font gagner **beaucoup** de points.)**
+
 # Gestion de projet
 ***(En gros les points qu'il nous a été demandés de remplir sur Moodle.)***
 
