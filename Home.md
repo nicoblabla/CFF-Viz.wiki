@@ -15,5 +15,26 @@ Dans le cadre du cours de visualisation de l'information du Master HES-SO, les �
 * Visualisations des incidents, travaux et autres données statiques, sur la carte
 * Visualisation du trafic
 
+# Démarche proposée
+
+Le travail sera organisé de la manière suivante :
+
+* Analyse :
+  + Définition du public cible du projet
+  + Définition de l'intention/objectif du projet
+  + Sélection du set de données
+  + Rapide état de l'art pour **s'inspirer** et **avoir une idée de ce qu'il est possible de faire**
+
+- Conception :
+  + Réalisation des différentes maquettes UI
+  + Déjà réfléchir intensément à la mise en place des concepts vus en classe
+  + Répartition du travail entre les membres du groupes
+
+* Implémentation : 
+  + Visualisation des retards
+  + Visualisation des incidents, travaux et autres données statiques
+  + Visualisation du trafic
+  + **Tout en s'assurant, à chaque étape du développement, que les concepts vus en classe sont respectés**
+
 
 </div>
