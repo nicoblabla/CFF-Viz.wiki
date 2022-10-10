@@ -1,6 +1,8 @@
 
 Peut-être faire qqch basée sur ce modèle ?
-\/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ \/ 
+
+\\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ \\/ 
+
 |Action|URL|Options|Auth|Details|Implemented|
 |------|---|-------|----|-------|-----------|
 |GET|/ OR /index| | No | Default page | ✔️ |
