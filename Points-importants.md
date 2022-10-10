@@ -1,5 +1,5 @@
 # Gestion de projet
-***(En gros les points qu'il nous a demandé de remplir sur Moodle.)***
+***(En gros les points qu'il nous a été demandés de remplir sur Moodle.)***
 
 |Tâches|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
