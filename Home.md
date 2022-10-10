@@ -36,7 +36,11 @@ Le travail sera organisé de la manière suivante :
   + Visualisation des retards
   + Visualisation des incidents, travaux et autres données statiques
   + Visualisation du trafic
-  + **Tout en s'assurant, à chaque étape du développement, que les concepts vus en classe sont respectés**
+  + **Tout en s'assurant, à chaque étape du développement, que les concepts vus en classe sont toujours respectés**
 
+# Liens
+
+* [**Maquettes**](Maquettes)
+* [**Points importants**](Points-importants)
 
 </div>
