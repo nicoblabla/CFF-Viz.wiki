@@ -7,7 +7,7 @@
 
 # Contexte
 
-Dans le cadre du cours de visualisation de l'information du Master HES-SO, les étudiants sont amenées à réaliser un projet dans lequel ils doivent présenter visuellement un set arbitraire de données. Ce projet **doit** être **interactif** et avoir un **public cible** et un **objectif précis** et **clairement définis**.
+Dans le cadre du cours de visualisation de l'information du Master HES-SO, les étudiants sont amenées à réaliser un projet dans lequel ils doivent présenter visuellement un set arbitraire de données. Ce projet **doit** être **interactif** et avoir un **public cible** et un **objectif** qui soient **précis** et **clairement définis**.
 
 # But du projet
 
