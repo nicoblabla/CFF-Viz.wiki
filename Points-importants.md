@@ -5,10 +5,10 @@
 
 |Tâches|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
-|1. Public cible|| ❌ |
-|2. Intention/objectif|| ❌ |
-|3. Choix des données|| ❌ |
-|4. Descriptif du projet|| ❌ |
+|1. Public cible|| ✔️ |
+|2. Intention/objectif|| ✔️ |
+|3. Choix des données|| ✔️ |
+|4. Descriptif du projet|| ✔️ |
 
 # Mise en pratique des concepts vus en cours
 ***(Car on va devoir justifier de tout ce qu'on implémente.)***
