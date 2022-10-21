@@ -18,16 +18,16 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 Plus précisement Slides 12, 20, 21, 22 et 23 de InfoVisMSE_04.pdf
 
-#### Personnes souffrant de daltonisme
+### 1.1.1. Personnes souffrant de daltonisme
 
 // TODO
 
-#### Contraste et la readability
+### 1.1.2. Contraste et la readability
 
 
 // TODO
 
-#### Color guideliness
+### 1.1.3. Color guideliness
 
 
 // TODO
