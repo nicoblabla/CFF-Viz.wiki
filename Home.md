@@ -14,7 +14,7 @@ Dans le cadre du cours de visualisation de l'information du Master HES-SO, les �
 Minimum-Valuable-Project (MVP) :
 
 * Visualisations des retards ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/))
-  * Lieux avec le plus de retard (Heatmap)
+  * "Statistiques" sur les lieux avec le plus de retard (Heatmap) (jour précédent)
 * Visualisation du trafic ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) ou [**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisation des gares ([**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisations des projets de construction ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/construction-projects/information/))
