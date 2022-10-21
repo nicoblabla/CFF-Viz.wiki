@@ -15,8 +15,8 @@
 
 |Concepts|Informations supplémentaires *(Facultatif)*|Fait ?|
 |--------|-------------------------------------------|------|
-|Considérer les personnes souffrant de daltonisme|Slide 12, InfoVisMSE_04.pdf| ❌ |
-|Le contraste & la Readability|Slide 20, InfoVisMSE_04.pdf| ❌ |
+|Considérer les couleurs|daltonisme, contraste & readability et color guidelines| ❌ |
+|Concept N°2|| ❌ |
 |Concept N°3|| ❌ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
