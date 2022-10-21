@@ -28,7 +28,7 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 ## 1.3. Preattentive Processing
 
-*Plus précisement sur les Slides **À COMPLETER** du PDF InfoVisMSE_04.*
+*Plus précisement sur les Slides **[À COMPLETER]** du PDF InfoVisMSE_04.*
 
 // TODO
 
