@@ -17,6 +17,6 @@
 |--------|-------------------------------------------|------|
 |Color Guidelines|daltonisme, contraste, readability et plus| ❌ |
 |Typography Guidelines|| ❌ |
-|Concept N°3|| ❌ |
+|Preattentive Processing|| ❌ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
