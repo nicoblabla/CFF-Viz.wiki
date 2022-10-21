@@ -43,6 +43,9 @@ Le travail sera organisé de la manière suivante :
 
 * Implémentation : 
   + Visualisation des retards
+    - Retards pour chaque lignes. Plus il y a de retards entre deux villes, plus la ligne sera rouge.
+    - Retards selon le type de train (IR, IC, RE, etc)
+    - Retards selon la gare
   + Visualisation des incidents, travaux et autres données statiques
   + Visualisation du trafic
   + **Tout en s'assurant, à chaque étape du développement, que les concepts vus en classe sont toujours respectés**
