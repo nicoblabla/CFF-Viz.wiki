@@ -15,7 +15,7 @@ Minimum-Valuable-Project (MVP) :
 
 * Visualisation du trafic ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) ou [**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisations des retards ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/))
-  * "Statistiques" sur les lieux avec le plus de retard avec des Heatmaps (jour précédent)
+  * "Statistiques" sur les lieux avec le plus de retard avec des Heatmaps
 * Visualisation des gares ([**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisations des projets de construction ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/construction-projects/information/))
 
