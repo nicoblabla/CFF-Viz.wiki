@@ -16,7 +16,7 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 ## 1.1. Considérer les couleurs
 
-Plus précisement Slides 12, 20, 21, 22 et 23 de InfoVisMSE_04.pdf
+*Plus précisement sur les Slides 12, 20, 21, 22 et 23 du PDF InfoVisMSE_04.*
 
 ### 1.1.1. Personnes souffrant de daltonisme
 
