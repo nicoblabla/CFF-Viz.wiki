@@ -14,21 +14,21 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 # 1. Concepts
 
-## 1.1. Considérer les couleurs
+## 1.1. Color Guidelines
 
 *Plus précisement sur les Slides 12, 20, 21, 22 et 23 du PDF InfoVisMSE_04.*
 
-### 1.1.1. Personnes souffrant de daltonisme
+// TODO
+
+## 1.2. Typography Guidelines
+
+*Plus précisement sur les Slides 24 , 27 et 28 du PDF InfoVisMSE_04.*
 
 // TODO
 
-### 1.1.2. Contraste et la readability
+## 1.3. Preattentive Processing
 
-
-// TODO
-
-### 1.1.3. Color guideliness
-
+*Plus précisement sur les Slides **À COMPLETER** du PDF InfoVisMSE_04.*
 
 // TODO
 
