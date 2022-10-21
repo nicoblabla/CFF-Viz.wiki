@@ -16,16 +16,16 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 ## 1.1. Considérer les couleurs
 
-### 1.1.1. Personnes souffrant de daltonisme (Slide 12, InfoVisMSE_04.pdf)
+#### Personnes souffrant de daltonisme (Slide 12, InfoVisMSE_04.pdf)
 
 // TODO
 
-### 1.1.2. Contraste et la readability (Slide 20, InfoVisMSE_04.pdf)
+#### Contraste et la readability (Slide 20, InfoVisMSE_04.pdf)
 
 
 // TODO
 
-### 1.1.3. Color guideliness (Slide 21 à 23, InfoVisMSE_04.pdf)
+#### Color guideliness (Slide 21 à 23, InfoVisMSE_04.pdf)
 
 
 // TODO
