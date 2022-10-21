@@ -13,14 +13,15 @@ Dans le cadre du cours de visualisation de l'information du Master HES-SO, les �
 
 Minimum-Valuable-Project (MVP) :
 
+* Visualisations des retards ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/))
+  * Lieux avec le plus de retard (Heatmap)
 * Visualisation des gares ([**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisation du trafic ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) ou [**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
 * Visualisations des projets de construction ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/construction-projects/information/))
-* Visualisation des magasins des gares ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/))
-* Visualisations des retards ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/))
 
 Nice-To-Have (NTH) :
 
+* Visualisation des magasins des gares ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/))
 * Visualisation des informations de trafic en DIRECT-LIVE-SUR-NRJ12-GUILLAUME-RADIO-2.0-CAUET ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/))
 
 # Démarche proposée
