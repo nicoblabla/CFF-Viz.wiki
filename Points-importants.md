@@ -15,7 +15,7 @@
 
 |Concepts|Informations supplémentaires *(Facultatif)*|Fait ?|
 |--------|-------------------------------------------|------|
-|Prendre en compte les personnes souffrant de daltonisme|| ❌ |
+|Considérer les personnes souffrant de daltonisme|| ❌ |
 |Concept N°2|| ❌ |
 |Concept N°3|| ❌ |
 
