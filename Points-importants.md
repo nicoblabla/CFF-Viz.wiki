@@ -15,8 +15,8 @@
 
 |Concepts|Informations supplémentaires *(Facultatif)*|Fait ?|
 |--------|-------------------------------------------|------|
-|Considérer les couleurs|daltonisme, contraste & readability et color guidelines| ❌ |
-|Concept N°2|| ❌ |
+|Color Guidelines|daltonisme, contraste, readability et plus| ❌ |
+|Typography Guidelines|| ❌ |
 |Concept N°3|| ❌ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
