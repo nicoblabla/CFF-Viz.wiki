@@ -6,13 +6,13 @@
 
 ## Fonctionnalité N°1
 
-Pk on pense que cette fonctionnalité respecte / est bénéfique / est nécessaire à ce qu'on a vu en cours.
+Pk on pense que cette fonctionnalité respecte / est bénéfique / est nécessaire / a été implémentée en adéquation avec ce qu'on a vu en cours.
 
 ## ...
 
 # 1. Concepts
 
-## Concept N°1
+## Considérer les personnes souffrant de daltonisme
 
 Pk on pense qu'on a mis en place ce concept comme il faut.
 
