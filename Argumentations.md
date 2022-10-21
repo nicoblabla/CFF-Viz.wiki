@@ -14,8 +14,20 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 # 1. Concepts
 
-## Considérer les personnes souffrant de daltonisme
+## 1.1. Considérer les couleurs
 
-Pk on pense qu'on a mis en place ce concept comme il faut.
+### 1.1.1. Personnes souffrant de daltonisme (Slide 12, InfoVisMSE_04.pdf)
+
+// TODO
+
+### 1.1.2. Contraste et la readability (Slide 20, InfoVisMSE_04.pdf)
+
+
+// TODO
+
+### 1.1.3. Color guideliness (Slide 21 à 23, InfoVisMSE_04.pdf)
+
+
+// TODO
 
 ## ...
