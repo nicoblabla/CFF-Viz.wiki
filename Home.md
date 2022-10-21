@@ -13,11 +13,11 @@ Dans le cadre du cours de visualisation de l'information du Master HES-SO, les �
 
 Minimum-Valuable-Project (MVP) :
 
-* Visualisation des gares ([**données**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020) (opentransportdata))
-* Visualisation du trafic ([**données**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) (data.sbb) ou [**données**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020) (opentransportdata))
-* Visualisations des projets de construction ([**données**](https://data.sbb.ch/explore/dataset/construction-projects/information/) (data.sbb))
-* Visualisation des magasins des gares ([**données**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/) (data.sbb))
-* Visualisations des retards ([**données**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) (data.sbb))
+* Visualisation des gares ([**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
+* Visualisation du trafic ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/) ou [**données _opentransportdata_**](https://opentransportdata.swiss/en/dataset/timetable-2022-gtfs2020))
+* Visualisations des projets de construction ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/construction-projects/information/))
+* Visualisation des magasins des gares ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/))
+* Visualisations des retards ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/actual-data-sbb-previous-day/information/))
 
 Nice-To-Have (NTH) :
 
