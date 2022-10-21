@@ -21,7 +21,7 @@ Minimum-Valuable-Project (MVP) :
 
 Nice-To-Have (NTH) :
 
-* Visualisation des informations de trafic en DIRECT-LIVE-SUR-NRJ12-GUILLAUME-RADIO-2.0-CAUET ([**données**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/) (data.sbb))
+* Visualisation des informations de trafic en DIRECT-LIVE-SUR-NRJ12-GUILLAUME-RADIO-2.0-CAUET ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/))
 
 # Démarche proposée
 
