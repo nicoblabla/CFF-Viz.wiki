@@ -18,6 +18,6 @@
 |Color Guidelines|daltonisme, contraste, readability et plus| ❌ |
 |Typography Guidelines|fonts, symbols, serifs et plus| ❌ |
 |Preattentive Processing|qu'est-ce qui attire le regard ?| ❌ |
-|...| ❌ |
+|...|| ❌ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
