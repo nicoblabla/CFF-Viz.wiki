@@ -12,8 +12,6 @@ Pk on pense que cette fonctionnalité respecte / est bénéfique / est nécessai
 
 Typiquement justifié de la façon dont cette fonctionnalité présente un type de données ("oh lol, on a mis les trains sur une carte car c'est carrément parlant, pertinent et très facile de savoir leur position à un certain temps en regardant directement une carte").
 
-## ...
-
 # 1. Concepts
 
 ## 1.1. Color Guidelines
