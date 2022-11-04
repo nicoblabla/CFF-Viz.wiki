@@ -30,6 +30,6 @@
 |Preattentive processing & Gestalt Laws|principes sur la perception visuelle humaine| ❌ |
 |Guidelines Générales (sorry peut pas être plus précis)| - | ❌ |
 |Graphic Semiology *(Optional)*| - | ❌  |
-|Data/feature Mapping, Data-Ink ratio, Data Density & Lie Factor *(Encore plus optional)*| - | ❌ |
+|Data (Feature) Mapping/-Ink ratio/Density & Lie Factor *(Encore plus optional)*| - | ❌ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
