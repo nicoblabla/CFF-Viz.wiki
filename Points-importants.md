@@ -17,7 +17,7 @@
 |1. Le projet| - | ❌ |
 |2. Les slides de la présentation| - | ❌ |
 |3. L'argumentation des choix|chez nous sur le Wiki directement| ❌ |
-|4. La documentation (?)| à demander ce que c'est véritablement | ❌ |
+|4. La documentation|chez nous sur le Wiki directement| ❌ |
 
 
 # Mise en pratique des concepts vus en cours
