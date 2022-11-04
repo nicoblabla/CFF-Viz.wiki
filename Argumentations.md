@@ -22,14 +22,30 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 ## 1.2. Typography Guidelines
 
-*Plus précisement sur les Slides 24 , 27 et 28 du PDF InfoVisMSE_04.*
+*Plus précisement sur les Slides 24, 27 et 28 du PDF InfoVisMSE_04.*
 
 // TODO
 
-## 1.3. Preattentive Processing
+## 1.3. Preattentive processing & Gestalt Laws
 
-*Plus précisement sur les Slides **[À COMPLETER]** du PDF InfoVisMSE_04.*
+*Plus précisement sur les Slides 30, 31, 32 et 33 du PDF InfoVisMSE_04.*
 
 // TODO
 
-## ...
+## 1.4 Guidelines Générales (sorry peut pas être plus précis)
+
+*Plus précisement sur les Slides 45 et 46 du PDF InfoVisMSE_04.*
+
+// TODO
+
+## 1.5. Graphic Semiology *(Optional)*
+
+*Plus précisement sur les Slides 34, 35 et 36 du PDF InfoVisMSE_04.*
+
+// TODO
+
+## 1.6. Data/feature Mapping, Data-Ink ratio, Data Density & Lie Factor *(Encore plus optional)*
+
+*Plus précisement sur les Slides 37 à 44 du PDF InfoVisMSE_04.*
+
+// TODO
