@@ -44,7 +44,7 @@ Typiquement justifié de la façon dont cette fonctionnalité présente un type 
 
 // TODO
 
-## 1.6. Data/feature Mapping, Data-Ink ratio, Data Density & Lie Factor *(Encore plus optional)*
+## 1.6. Data Mapping/-Ink ratio/Density & Lie Factor (Super optional)
 
 *Plus précisement sur les Slides 37 à 44 du PDF InfoVisMSE_04.*
 
