@@ -49,7 +49,7 @@ Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est 
 
 
 
-# Présentation et interaction
+# Interaction
 
 
 
