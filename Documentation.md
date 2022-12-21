@@ -45,11 +45,13 @@ Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est 
 
 </div>
 
-# Représentation
+# Représentation & Interaction
 
 <div align="justify">
 
-### Page 1 - Informations générales
+## Page 1 - Informations générales
+
+### Représentation
 
 Pour la première page, nous avons fait le choix de représenter les informations avec des icônes et des compteurs qui s'incrémentent à l'ouverture de la page. Ces données sont toutes de nature très différentes et ont pour objectif d'apporter **ensemble** une vue d'ensemble de l'étendu du système ferroviaire en Suisse. Le choix logique, selon nous, était de représenter chacune de ces données de façon individuelle. L'utilisation de diagram ou de charts aurait été peu pertinente.
 
@@ -57,17 +59,41 @@ Pour la première page, nous avons fait le choix de représenter les information
 <img src="https://user-images.githubusercontent.com/1577282/208982356-b6f274d2-4f2f-41c2-92ef-ce3d22b80993.png" width="50%" />
 </div>
 
-### Page 2 - Retards des trains
+### Interaction
+
+```py
+# TODO
+```
+
+## Page 2 - Retards des trains
+
+### Représentation
 
 Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre aux utilisateurs de très facilement remarquer les zones géographiques où le plus de retards ou d'annulations de trains sont observés. Dès lors, la carte était pour nous la représentation la plus logique.
 
-</div>
+```py
+# TODO
+```
 
-# Interaction
+### Interaction
 
-<div align="justify">
+```py
+# TODO
+```
 
+## Page 3 - Visualisation des trains
 
+### Représentation
+
+```py
+# TODO
+```
+
+### Interaction
+
+```py
+# TODO
+```
 
 </div>
 
@@ -75,6 +101,8 @@ Pour la deuxième page, nous avons fait le choix de représenter les information
 
 <div align="justify">
 
-
+```py
+# TODO
+```
 
 </div>
