@@ -37,7 +37,7 @@ L'objectif du projet est de mettre à disposition une plateforme en ligne, perme
 
 ### Message à transmettre
 
-Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est de permettre aux utilisateurs de s'informer et de s'intéresser au système ferroviaire en Suisse. Il est évident néanmoins que des conclusions peuvent être tirées grâce aux informations contenues sur la plateforme : Un utilisateur pourra, par exemple, se forger un avis sur des régions de Suisse trop peu desservies ou mal desservies (retards/annulations) comparées à d'autres.
+Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est de permettre aux utilisateurs de s'informer et de s'intéresser au système ferroviaire en Suisse. Il est évident néanmoins que des conclusions peuvent être tirées grâce aux informations contenues sur la plateforme : Un utilisateur pourra, par exemple, se forger un avis sur des régions de Suisse trop peu desservies (nombre de trains) ou trop mal desservies (retards/annulations) comparées à d'autres.
 
 # Représentation
 
