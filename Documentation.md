@@ -1,6 +1,6 @@
-<div align="justify">
-
 # Choix des données
+
+<div align="justify">
 
 Notre projet étant centré sur les CFF (et autres compagnies de transports Suisses), les données utilisées dans le cadre de ce projet proviennent sans surprise des endroits suivants :
 
@@ -11,7 +11,11 @@ Plus précisément les données concernant la visualisation du trafic ont été 
 
 Les données des retards fournies par les CFF sont mises à jour, chaque jour, avec les retards du **jour précédent** et ne sont disponibles que 24h. Dès lors, pour avoir un échantillon suffisamment pertinent, nous conservons et compilons les données à partir du **19 octobre** et jusqu'au **23 décembre** (jour de la présentation).
 
+</div>
+
 # Intention, message à transmettre, public
+
+<div align="justify">
 
 ***Info :** Dans le cadre de ce projet le terme CFF désigne l'ensemble des compagnies ferroviaires de Suisse.*
 
@@ -39,6 +43,8 @@ L'objectif du projet est de mettre à disposition une plateforme en ligne, perme
 
 Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est de permettre aux utilisateurs de s'informer et de s'intéresser au système ferroviaire en Suisse. Il est évident néanmoins que des conclusions peuvent être tirées grâce aux informations contenues sur la plateforme : Un utilisateur pourra, par exemple, se forger un avis sur des régions de Suisse trop peu desservies (nombre de trains) ou trop mal desservies (retards/annulations) comparées à d'autres.
 
+</div>
+
 # Représentation
 
 
@@ -50,5 +56,3 @@ Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est 
 # Critique outil(s) utilisé(s)
 
 
-
-</div>
