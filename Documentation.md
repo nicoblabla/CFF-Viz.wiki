@@ -31,9 +31,13 @@ L'objectif du projet est de mettre à disposition une plateforme en ligne, perme
    3. Le retard moyen le long de la ligne ou pour la station.
    4. Le nombre de trains annulés.
 
-3. La troisième page permet de visualiser une journée typique des trains en Suisse. Il est possible de changer la vitesse de la simulation afin de rendre la visualisation plus intéressante. L'utilisateur peut également filtrer les trains qu'il souhaite afficher par type ou selon l'agence (compagnie de trains). Cette page qui s'adresse autant aux curieux voulant voir des points bouger sur une carte, qu'aux passionnés souhaitant visualiser seulement certains types de train.
+3. La troisième page permet de visualiser une journée typique des trains en Suisse (1). Il est possible de changer la vitesse de la simulation afin de rendre la visualisation plus intéressante. L'utilisateur peut également filtrer les trains qu'il souhaite afficher par type ou selon l'agence (compagnie de trains). Cette page qui s'adresse autant aux curieux voulant voir des points bouger sur une carte, qu'aux passionnés souhaitant visualiser seulement certains types de train.
 
-***Info :** Les données des CFF contiennent également les horaires de trains français et allemands ne passant jamais par la Suisse.*
+***(1)** Les données des CFF contiennent également les horaires de trains français et allemands ne passant jamais par la Suisse.*
+
+### Message à transmettre
+
+Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est de permettre aux utilisateurs de s'informer et de s'intéresser au système ferroviaire en Suisse. Il est évident néanmoins que des conclusions peuvent être tirées grâce aux informations contenues sur la plateforme : Un utilisateur pourra, par exemple, se forger un avis sur des régions de Suisse trop peu desservies ou mal desservies (retards/annulations) comparées à d'autres.
 
 # Représentation
 
