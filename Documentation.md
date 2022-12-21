@@ -1,4 +1,4 @@
-<div align="justifiy">
+<div align="justify">
 
 # Choix des données
 
@@ -24,13 +24,16 @@ Personnes passionnées par les CFF, personnes curieuses des CFF.
 L'objectif du projet est de mettre à disposition une plateforme en ligne, permettant d'obtenir des informations concernant les CFF. Elle permet aux usagers, aux passionnées comme aux curieux, de visualiser le système ferroviaire en Suisse et de s'y intéresser :
 
 1. Tout d'abord, la première page montre de multiples informations concernant les train en Suisse. L'idée est de fournir d'entrée de jeu des "fun facts" permettant d'attirer l'attention et l'intérêt de l'utilisateur. De plus, bien qu'amusants et surprenants, ces faits permettent à l'utilisateur de s'informer très rapidement sur l'étendu du système ferroviaire en Suisse. Passionnées comme curieux, y trouveront leur compte.
-2. La seconde page permet de visualiser le retard le long de différentes lignes. Grâce au code couleur, il est aisé de visionner quels sont les trajets en Suisse qui emmagasinent le plus de retards. Il est également possible d'afficher les retards par stations et de les affiner par jour et par heure. Cette page intéresse les curieux car une vue d'ensemble des retards en Suisse est très facile à obtenir. Néanmoins, elle intéresse surtout les passionnés qui peuvent s'amuser avec les différents filtres et obtenir plus d'informations sur les retards en passant la souris sur les lignes ou les stations :
+
+2. La seconde page permet de visualiser le retard le long de différentes lignes ou pour les stations (gares). Grâce au code couleur, il est aisé de visionner quels sont les trajets ou les stations en Suisse qui emmagasinent le plus de retards. Avec les filtres, il est également possible de les affiner par jour et par heure. Cette page intéresse les curieux car il est très facile d'avoir une vue d'ensemble des retards en Suisse. Néanmoins, elle intéresse surtout les passionnés qui peuvent s'amuser avec les différents filtres et obtenir plus d'informations sur les retards en passant la souris sur les lignes ou les stations :
    1. Le trajet de la ligne ou le nom de la station.
    2. Le nombre de train (en quelque sorte le nombre d'échantillon) sur lequel le retard moyen a été calculé.
    3. Le retard moyen le long de la ligne ou pour la station.
    4. Le nombre de trains annulés.
 
+3. La troisième page permet de visualiser une journée typique des trains en Suisse. Il est possible de changer la vitesse de la simulation afin de rendre la visualisation plus intéressante. L'utilisateur peut également filtrer les trains qu'il souhaite afficher par type ou selon l'agence (compagnie de trains). Cette page qui s'adresse autant aux curieux voulant voir des points bouger sur une carte, qu'aux passionnés souhaitant visualiser les types de trains selon les 
 
+***Info :** Les données des CFF contiennent également les horaires de trains français et allemands ne passant jamais par la Suisse.*
 
 # Représentation
 
