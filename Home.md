@@ -57,7 +57,6 @@ Le travail sera organisé de la manière suivante :
 
 * [**Documentations**](Documentations)
 * [**Argumentations**](Argumentations)
-* [**Maquettes**](Maquettes)
 * [**Points importants**](Points-importants)
 * [**Références**](Références)
 
