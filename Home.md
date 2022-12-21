@@ -2,7 +2,7 @@
 
 <div align="center">
 <h1>Bienvenue sur le Wiki de CFF-Viz !</h1>
-<img src="https://www.ville-rail-transports.com/wp-content/uploads/2017/04/cff.png" width="35%">
+<img src="https://user-images.githubusercontent.com/1577282/208927592-cdc23cb4-d97d-4247-9f92-436cbe621d06.png" width="30%">
 </div>
 
 # Contexte
