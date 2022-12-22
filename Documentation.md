@@ -69,6 +69,9 @@ L'interaction sur la page d'acceuil est limitée au bouton permettant d'alterner
 
 Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre aux utilisateurs de très facilement remarquer les zones géographiques où le plus de retards ou d'annulations de trains sont observés. Dès lors, la carte était pour nous la représentation la plus logique.
 
+![image](https://user-images.githubusercontent.com/58853802/209135268-19fad847-c0df-4347-8709-e702f08e7701.png)
+
+
 ### Interaction
 
 L'interaction est séparée entre deux zones principales, la carte et les contrôles.
@@ -85,6 +88,9 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 ```py
 # TODO
 ```
+
+![image](https://user-images.githubusercontent.com/58853802/209134933-ceb1f979-e413-4e6d-b1ed-0c49de0c6189.png)
+
 
 ### Interaction
 
