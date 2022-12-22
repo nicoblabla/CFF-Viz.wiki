@@ -1,4 +1,4 @@
-# Choix des données
+# 1. Choix des données
 
 <div align="justify">
 
@@ -13,17 +13,17 @@ Les données des retards fournies par les CFF sont mises à jour, chaque jour, a
 
 </div>
 
-# Intention, message à transmettre, public
+# 2. Intention, message à transmettre, public
 
 <div align="justify">
 
 ***Info :** Dans le cadre de ce projet le terme CFF désigne l'ensemble des compagnies ferroviaires de Suisse.*
 
-### Public cible
+## 2.1. Public cible
 
 Personnes passionnées par les CFF, personnes curieuses des CFF.
 
-### Intention
+## 2.2. Intention
 
 L'objectif du projet est de mettre à disposition une plateforme en ligne, permettant d'obtenir des informations concernant les CFF. Elle permet  aux passionnées comme aux curieux, de visualiser le système ferroviaire en Suisse et de s'y intéresser :
 
@@ -39,19 +39,19 @@ L'objectif du projet est de mettre à disposition une plateforme en ligne, perme
 
 ***(1)** Les données des CFF contiennent également les horaires de trains français et allemands ne passant jamais par la Suisse.*
 
-### Message à transmettre
+## 2.3. Message à transmettre
 
 Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est de permettre aux utilisateurs de s'informer et de s'intéresser au système ferroviaire en Suisse. Il est évident néanmoins que des conclusions peuvent être tirées grâce aux informations contenues sur la plateforme : Un utilisateur pourra, par exemple, se forger un avis sur des régions de Suisse trop peu desservies (nombre de trains) ou trop mal desservies (retards/annulations) comparées à d'autres.
 
 </div>
 
-# Représentation & Interaction
+# 3. Représentation & Interaction
 
 <div align="justify">
 
-## Page 1 - Informations générales
+## 3.1. Page 1 - Informations générales
 
-### Représentation
+### 3.1.1. Représentation
 
 Pour la première page, nous avons fait le choix de représenter les informations avec des icônes et des compteurs qui s'incrémentent à l'ouverture de la page. Ces données sont toutes de nature très différentes et ont pour objectif d'apporter **ensemble** une vue d'ensemble de l'étendu du système ferroviaire en Suisse. Le choix logique, selon nous, était de représenter chacune de ces données de façon individuelle. L'utilisation de diagram ou de charts aurait ici été peu pertinente.
 
@@ -59,13 +59,13 @@ Pour la première page, nous avons fait le choix de représenter les information
 <img src="https://user-images.githubusercontent.com/1577282/208982356-b6f274d2-4f2f-41c2-92ef-ce3d22b80993.png" width="60%" />
 </div>
 
-### Interaction
+### 3.1.2. Interaction
 
 L'interaction sur la page d’accueil est limitée au bouton permettant d'alterner entre les modes jour/nuit.
 
-## Page 2 - Retards des trains
+## 3.2. Page 2 - Retards des trains
 
-### Représentation
+### 3.2.1. Représentation
 
 Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre de voir où les retards et les annulations sont les plus fréquents et pouvoir tirer des conclusions sur les facteurs qui peuvent y être liés, tels que la géographie de la Suisse (montagne, plaine, ville), les conditions météorologiques (neige, froid) ou autres raisons auxquels l'utilisateur pourrait penser. Dès lors, la carte était pour nous le moyen plus visuel et le plus facile à comprendre pour représenter ces informations.
 
@@ -73,7 +73,7 @@ Pour la deuxième page, nous avons fait le choix de représenter les information
 <img src="https://user-images.githubusercontent.com/58853802/209135268-19fad847-c0df-4347-8709-e702f08e7701.png" width="95%" />
 </div>
 
-### Interaction
+### 3.2.2. Interaction
 
 L'interaction est séparée entre deux zones principales, la carte et les contrôles.
 
@@ -82,9 +82,9 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 - Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier les données affichées sur la carte. Deux types de retards sont proposés, par ligne et par station. Les retards peuvent ensuite être filtrés par jour et par heure ou alors simplement afficher la totalité des données.
 
 
-## Page 3 - Visualisation des trains
+## 3.3. Page 3 - Visualisation des trains
 
-### Représentation
+### 3.3.1. Représentation
 
 Pour la troisième page, nous avons fait le choix de montrer les trains sur une carte également. Les trains en Suisse parcourent de longues distances, et les données des CFF contiennent également des trains traversant les frontières vers les 4 pays voisins, voir simplement des trains français ou allemand ne rentrant jamais sur le sol Suisse. Représenter ces déplacements sur une carte était donc le meilleur moyen de les visualiser de manière claire et concise.
 
@@ -94,7 +94,7 @@ Sur une carte cela donne également une excellente idée de l'étendue du résea
 <img src="https://user-images.githubusercontent.com/58853802/209134933-ceb1f979-e413-4e6d-b1ed-0c49de0c6189.png" width="95%" />
 </div>
 
-### Interaction
+### 3.3.2. Interaction
 
 L'interaction est séparée entre deux zones principales, la carte et les contrôles.
 
@@ -105,13 +105,13 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 </div>
 
-# Critique outil(s) utilisé(s)
+# 4. Critique outil(s) utilisé(s)
 
 <div align="justify">
 
-## Critique des outils
+## 4.1. Critique des outils
 
-### Application web
+### 4.1.1. Application web
 
 Dès le départ nous nous sommes dirigées sur la création d'une application web. En effet, nous souhaitions avoir une grande liberté de création que le web nous offrait tout particulièrement. Visuellement, et à l'exception de quelques détails, nous avons pu relativement facilement (notamment grâce au CSS et à Bootstrap) donner l'aspect visuel que l'on souhaitait à notre application :
 * Nous avons pu offrir aux utilisateurs atteint de différents types de daltonismes, la possibilité d'apprécier notre application. Les couleurs ont été facilement personnalisées, grâce au CSS et à Bootstrap, et choisies d'après différentes ressources en la matière ([Extension Colorblindly](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg?authuser=1?authuser=1&gclid=Cj0KCQiA-oqdBhDfARIsAO0TrGFJxoaJ6qyEwYo_tqCmD9QYPnYJ3mhDOAUaVEpOtX2tcNSFEalrbLIaApMYEALw_wcB) et [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40)).
@@ -119,13 +119,13 @@ Dès le départ nous nous sommes dirigées sur la création d'une application we
 * Grâce à notre application web déployée directement avec GitHub, elle est accessible au plus grand nombre, ce qui était justement le but : application dédiée aux passionnés et aux curieux.
 - Notre application peut alors, grâce au web, être visualisée sur différents types d'appareils. Dès lors, nous aurions souhaité rendre l'application plus responsive mais n'avons pas pu le faire par manque de temps. Néanmoins, du moment que l'appareil utilisé possède un format d'image plus proche du 16:9 que du 1:1, alors l'application s'affiche bien.
 
-### Préparation des données
+### 4.1.2. Préparation des données
 
 Pour la préparation des données "statistiques" (sur les retards), nous avons utilisé la librairie Pandas en Python avec un Notebook Jupyter. Les moyennes des retards par lignes ou par stations et par tranche journalière ou tranche horaire, ont dû être calculé préalablement avant d'être utilisé. En effet, les données fournies par les CFF ne présentent aucune statistique de ce style. Nous avons du réaliser ces moyennes nous-mêmes et Python était pour nous le meilleur outil pour cela.
 
 Pour la préparation des données de visualisation des trains, nous avons simplement utilisé le JavaScript. Le Python aurait également fonctionné, mais il ne fallait ici que nettoyer des données, pas de statistiques plus ou moins "complexes" à réaliser. Il s'agissait d'extraire des informations de 4 jeux de données différents uniquement celles qui nous intéressent dans le cadre de notre application.
 
-## Liste des outils utilisées
+## 4.2. Liste des outils utilisées
 
 Développement de l'application :
 
