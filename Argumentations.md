@@ -10,8 +10,9 @@ L'objectif principal était de rendre le site le plus accessible possible pour t
 
 Ci-dessous, la carte vue avec le type de daltonisme le plus commun, la deutéranomalie, grâce à Colorblindly. On remarque que les lignes sont toujours facilement reconnaisables.
 
-![image](https://user-images.githubusercontent.com/58853802/209204613-80d4ed3b-a752-416b-80ca-b721a8a3e740.png)
-
+<div align="center">
+<img src="https://user-images.githubusercontent.com/58853802/209204613-80d4ed3b-a752-416b-80ca-b721a8a3e740.png" width="95%" />
+</div>
 
 ## 1.2. Typography Guidelines
 
@@ -28,10 +29,15 @@ Quand le mode "Delay by station" est activé sur la page "CFF Delays", il est po
 
 Delay by line:
 
-![image](https://user-images.githubusercontent.com/58853802/209172056-ed759ae3-a796-4f98-88d2-23cfd51e9be3.png)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/58853802/209172056-ed759ae3-a796-4f98-88d2-23cfd51e9be3.png" width="95%" />
+</div>
+
 Delay by station:
 
-![image](https://user-images.githubusercontent.com/58853802/209171960-0dfcadaf-a7a3-45d2-93c0-23658a778416.png)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/58853802/209171960-0dfcadaf-a7a3-45d2-93c0-23658a778416.png" width="95%" />
+</div>
 
 ## 1.4 Guidelines Générales (sorry peut pas être plus précis)
 
