@@ -73,7 +73,7 @@ Nous sommes également conscients qu'avoir plus de données sur les retards nous
 
 ## 2.3. Responsiveness
 
-Ayant réalisé une application web (et donc accessible à tous types d'appareils), nous aurions aimé la rendre un peu plus responsive. Nous sommes conscients que l'application donne bien sur des appareils disposant d'un format d'image plus ou moins proche du 16:9. À partir de 1:1 et moins, seul la première page s'affiche correctement.
+Ayant réalisé une application web (et donc accessible à tous types d'appareils), nous aurions aimé la rendre un peu plus responsive. Nous sommes conscients que l'application donne bien sur des appareils disposant d'un format d'image plus ou moins proche du 16:9. À partir de 1:1 et moins, seul la première page s'affiche correctement. Néanmoins par manque de temps nous n'avons pu aller plus loin.
 
 ## 2.4. Un peu gourmand
 
