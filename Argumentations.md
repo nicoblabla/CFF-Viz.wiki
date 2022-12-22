@@ -4,8 +4,6 @@
 * Ça nous facilitera grandement le travail durant l'implémentation et durant la création de la présentation.
 - **(Honnêtement j'en sais rien, je propose des trucs.)**
 
-**(Je pense que c'est plus trop nécessaire !)**
-
 # ~~1. Fonctionnalités~~
 
 ## ~~Fonctionnalité N°1~~
@@ -13,6 +11,9 @@
 ~~Pk on pense que cette fonctionnalité respecte/est bénéfique/est nécessaire/a été implémentée en adéquation avec ce qu'on a vu en cours.~~
 
 ~~Typiquement justifié de la façon dont cette fonctionnalité présente un type de données ("oh lol, on a mis les trains sur une carte car c'est carrément parlant, pertinent et très facile de savoir leur position à un certain temps en regardant directement une carte").~~
+
+**/\ /\ /\ /\ /\ /\ /\ /\**
+**(Je pense que c'est plus trop nécessaire !)**
 
 # 1. Concepts
 
