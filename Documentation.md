@@ -61,9 +61,7 @@ Pour la première page, nous avons fait le choix de représenter les information
 
 ### Interaction
 
-```py
-# TODO
-```
+L'interaction sur la page d'acceuil est limitée au bouton permettant d'alterner entre les modes jour/nuit.
 
 ## Page 2 - Retards des trains
 
@@ -71,15 +69,14 @@ Pour la première page, nous avons fait le choix de représenter les information
 
 Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre aux utilisateurs de très facilement remarquer les zones géographiques où le plus de retards ou d'annulations de trains sont observés. Dès lors, la carte était pour nous la représentation la plus logique.
 
-```py
-# TODO
-```
-
 ### Interaction
 
-```py
-# TODO
-```
+L'interaction est séparée entre deux zones principales, la carte et les contrôles.
+
+- La carte est interactive. Il est possible de zoomer et de se déplacer afin de l'explorer. De plus, passer le curseur au-dessu d'une ligne fait apparaître une fenêtre pop-up contenant des informations plus détaillées la concernant.
+
+- Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier les données affichés sur la carte. Deux types de retards sont proposés, par ligne et par station. Les retards peuvent ensuite être davantage filtrés 
+
 
 ## Page 3 - Visualisation des trains
 
