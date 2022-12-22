@@ -27,7 +27,7 @@ Personnes passionnées par les CFF, personnes curieuses des CFF.
 
 L'objectif du projet est de mettre à disposition une plateforme en ligne, permettant d'obtenir des informations concernant les CFF. Elle permet aux usagers, aux passionnées comme aux curieux, de visualiser le système ferroviaire en Suisse et de s'y intéresser :
 
-1. Tout d'abord, la première page montre de multiples informations concernant les train en Suisse. L'idée est de fournir d'entrée de jeu des "fun facts" permettant d'attirer l'attention et l'intérêt de l'utilisateur. De plus, bien qu'amusants et surprenants, ces faits permettent à l'utilisateur de s'informer très rapidement sur l'étendu du système ferroviaire en Suisse. Passionnées comme curieux, y trouveront leur compte.
+1. Tout d'abord, la première page montre de multiples informations concernant les train en Suisse. L'idée est de fournir d'entrée de jeu des "fun facts" permettant d'attirer l'attention et l'intérêt de l'utilisateur. De plus, bien qu'amusants et surprenants, ces faits permettent à l'utilisateur de s'informer très rapidement sur l'étendue du système ferroviaire en Suisse. Passionnées comme curieux, y trouveront leur compte.
 
 2. La seconde page permet de visualiser le retard le long de différentes lignes ou pour les stations (gares). Grâce au code couleur, il est aisé de visionner quels sont les trajets ou les stations en Suisse qui emmagasinent le plus de retards. Avec les filtres, il est également possible de les affiner par jour et par heure. Cette page intéresse les curieux car il est très facile d'avoir une vue d'ensemble des retards en Suisse. Néanmoins, elle intéresse surtout les passionnés qui peuvent s'amuser avec les différents filtres et obtenir plus d'informations sur les retards en passant la souris sur les lignes ou les stations :
    1. Le trajet de la ligne ou le nom de la station.
@@ -61,7 +61,7 @@ Pour la première page, nous avons fait le choix de représenter les information
 
 ### Interaction
 
-L'interaction sur la page d'acceuil est limitée au bouton permettant d'alterner entre les modes jour/nuit.
+L'interaction sur la page d’accueil est limitée au bouton permettant d'alterner entre les modes jour/nuit.
 
 ## Page 2 - Retards des trains
 
@@ -77,7 +77,7 @@ Pour la deuxième page, nous avons fait le choix de représenter les information
 
 L'interaction est séparée entre deux zones principales, la carte et les contrôles.
 
-- La carte est interactive. Il est possible de zoomer et de se déplacer afin de l'explorer. De plus, passer le curseur au-dessu d'une ligne fait apparaître une fenêtre pop-up contenant des informations plus détaillées la concernant.
+- La carte est interactive. Il est possible de zoomer et de se déplacer afin de l'explorer. De plus, passer le curseur au-dessus d'une ligne fait apparaître une fenêtre pop-up contenant des informations plus détaillées la concernant.
 
 - Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier les données affichées sur la carte. Deux types de retards sont proposés, par ligne et par station. Les retards peuvent ensuite être filtrés par jour et par heure ou alors simplement afficher la totalité des données.
 
