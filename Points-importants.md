@@ -17,7 +17,7 @@
 |1. Le projet| - | ❌ |
 |2. Les slides de la présentation| - | ❌ |
 |3. L'argumentation des choix|chez nous sur le Wiki directement| ❌ |
-|4. La documentation|chez nous sur le Wiki directement| ❌ |
+|4. La documentation|chez nous sur le Wiki directement| ✔️ |
 
 
 # Mise en pratique des concepts vus en cours
@@ -25,9 +25,9 @@
 
 |Concepts|Informations supplémentaires *(Facultatif)*|Fait ?|
 |--------|-------------------------------------------|------|
-|Color Guidelines|daltonisme, contraste, readability et plus| ❌ |
-|Typography Guidelines|fonts, symbols, serifs et plus| ❌ |
-|Preattentive processing & Gestalt Laws|principes sur la perception visuelle humaine| ❌ |
+|Color Guidelines|daltonisme, contraste, readability et plus| ✔️ |
+|Typography Guidelines|fonts, symbols, serifs et plus| ✔️ |
+|Preattentive processing & Gestalt Laws|principes sur la perception visuelle humaine| ✔️ |
 |Guidelines Générales (sorry peut pas être plus précis)| - | ❌ |
 |Graphic Semiology *(Optional)*| - | ❌  |
 |Data Mapping/-Ink ratio/Density & Lie Factor *(Super optional)*| - | ❌ |
