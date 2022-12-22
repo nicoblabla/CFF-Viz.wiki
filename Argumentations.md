@@ -45,8 +45,6 @@ Sur le logo de CFF-Viz, on peut y remarquer le principe de Good Figure de Gestal
 
 ## 1.4 Guidelines Générales (sorry peut pas être plus précis)
 
-*Plus précisement sur les Slides 45 et 46 du PDF InfoVisMSE_04.*
-
 ### Simplify
 
 Pour améliorer la lisibilité des cartes Google Maps, certaines modifications ont été apportées afin de retirer les éléments inutiles à l'application (points d'intérêts, routes, etc...) et de ne conserver que le strict nécessaire (frontières, régions, noms de villes, etc...). Cela permet de rendre les cartes plus claires et plus faciles à comprendre pour les utilisateurs.
