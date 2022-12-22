@@ -35,7 +35,7 @@ Pour améliorer la lisibilité du site, une police sans-sérif a été choisie. 
 *Plus précisement sur les Slides 30, 31, 32 et 33 du PDF InfoVisMSE_04.*
 
 Guestalt, loi de la continuation:
-Lorsque l'on active le mode "Delay by station" sur la page "CFF Delays", il est toujours possible de deviner les principales lignes de chemins de fer grâce à la loi de la continuation de Gestalt.
+Quand le mode "Delay by station" est activé sur la page "CFF Delays", il est possible de deviner les principales lignes de chemins de fer grâce à la loi de la continuation de Gestalt. Cette loi de perception visuelle suggère que l'esprit humain a tendance à compléter les formes et à les relier entre elles de manière cohérente, ce qui facilite la reconnaissance des lignes de chemins de fer.
 
 ![image](https://user-images.githubusercontent.com/58853802/209172056-ed759ae3-a796-4f98-88d2-23cfd51e9be3.png)
 
