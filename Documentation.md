@@ -56,7 +56,7 @@ Il n'y a pas de message a proprement parlé. L'objectif de cette plateforme est 
 Pour la première page, nous avons fait le choix de représenter les informations avec des icônes et des compteurs qui s'incrémentent à l'ouverture de la page. Ces données sont toutes de nature très différentes et ont pour objectif d'apporter **ensemble** une vue d'ensemble de l'étendu du système ferroviaire en Suisse. Le choix logique, selon nous, était de représenter chacune de ces données de façon individuelle. L'utilisation de diagram ou de charts aurait ici été peu pertinente.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/1577282/208982356-b6f274d2-4f2f-41c2-92ef-ce3d22b80993.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1577282/208982356-b6f274d2-4f2f-41c2-92ef-ce3d22b80993.png" width="65%" />
 </div>
 
 ### Interaction
