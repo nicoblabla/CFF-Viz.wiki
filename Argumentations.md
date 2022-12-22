@@ -34,7 +34,12 @@ Pour améliorer la lisibilité du site, une police sans-sérif a été choisie. 
 
 *Plus précisement sur les Slides 30, 31, 32 et 33 du PDF InfoVisMSE_04.*
 
-// TODO
+Guestalt, loi de la continuation:
+Lorsque l'on active le mode "Delay by station" sur la page "CFF Delays", il est toujours possible de deviner les principales lignes de chemins de fer grâce à la loi de la continuation de Gestalt.
+
+![image](https://user-images.githubusercontent.com/58853802/209172056-ed759ae3-a796-4f98-88d2-23cfd51e9be3.png)
+
+![image](https://user-images.githubusercontent.com/58853802/209171960-0dfcadaf-a7a3-45d2-93c0-23658a778416.png)
 
 ## 1.4 Guidelines Générales (sorry peut pas être plus précis)
 
