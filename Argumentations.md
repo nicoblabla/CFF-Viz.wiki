@@ -28,7 +28,7 @@ L'objectif principal était de rendre le site le plus accessible possible pour t
 
 *Plus précisement sur les Slides 24, 27 et 28 du PDF InfoVisMSE_04.*
 
-Afin d'améliorer la lisibilité du site, une police sans-sérif a été choisie. De plus, le texte est toujours de couleur noir/blanc sur du blanc/noir.
+Pour améliorer la lisibilité du site, une police sans-sérif a été choisie. Cette police présente des traits uniformes et est considérée comme plus lisible sur écran que les polices à empattements. Le texte est également toujours affiché en noir sur fond blanc ou en blanc sur fond noir(night mode), afin de maximiser la lisibilité et de réduire la fatigue oculaire. Ces choix visent à rendre l'expérience sur le site agréable et fluide pour tous les utilisateurs.
 
 ## 1.3. Preattentive processing & Gestalt Laws
 
