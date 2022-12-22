@@ -77,8 +77,6 @@ Ayant réalisé une application web (et donc accessible à tous types d'appareil
 
 ## 2.4. Un peu gourmand
 
-L'application demande 
-
-## 2.5. Le changement de thème peut provoquer des bugs sur la map
+L'application peut demander pas mal de ressources pour visualiser les trains qui se déplacent sur la map. Nous avons tout de même grandement amélioré les performances avec les filtres sur les types de trains et les agences, ainsi qu'en changeant la manière d'afficher les points. Néanmoins, nous sommes conscients que l'application pourrait gagner un peu en optimisation.
 
 </div>
