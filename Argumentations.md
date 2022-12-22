@@ -1,11 +1,6 @@
-<div align="justify">
-
-* Sur cette page, il serait bien de conserver une trace écrite des arguments sur nos choix de représentation, d'interaction et d’utilisabilité.
-* Ça nous facilitera grandement le travail durant l'implémentation et durant la création de la présentation.
-- **(Honnêtement j'en sais rien, je propose des trucs.)**
-
-
 # 1. Concepts
+
+<div align="justify">
 
 ## 1.1. Color Guidelines
 
@@ -57,5 +52,9 @@ Pour améliorer la lisibilité des cartes Google Maps, certaines modifications o
 *Plus précisement sur les Slides 37 à 44 du PDF InfoVisMSE_04.*
 
 // TODO
+
+# 2. Améliorations
+
+
 
 </div>
