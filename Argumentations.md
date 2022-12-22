@@ -37,7 +37,9 @@ Delay by station:
 
 *Plus précisement sur les Slides 45 et 46 du PDF InfoVisMSE_04.*
 
-// TODO
+Simplicity: 
+
+Pour améliorer la lisibilité des cartes Google Maps, certaines modifications ont été apportées afin de retirer les éléments inutiles à l'application (points d'intérêts, routes, etc...) et de ne conserver que le strict nécessaire (frontières, régions, noms de villes, etc...). Cela permet de rendre les cartes plus claires et plus faciles à comprendre pour les utilisateurs.
 
 ## 1.5. Graphic Semiology *(Optional)*
 
