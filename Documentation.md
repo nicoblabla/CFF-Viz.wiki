@@ -109,8 +109,45 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 <div align="justify">
 
-```py
-# TODO
-```
+## Critique des outils
+
+### Application web
+
+Dès le départ nous nous sommes dirigées sur la création d'une application web. En effet, nous souhaitions avoir une grande liberté de création que le web nous offrait tout particulièrement. Visuellement, et à l'exception de quelques détails, nous avons pu relativement facilement (notamment grâce au CSS et à Bootstrap) donner le look que l'on souhaitait à notre application :
+* Nous avons pu offrir aux utilisateurs atteint de différents types de daltonismes, la possibilité d'apprécier quand notre application. Les couleurs ont été facilement personnalisées, grâce au CSS et à Bootstrap, et choisies d'après différentes ressources en la matière ([Extension Colorblindly](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg?authuser=1?authuser=1&gclid=Cj0KCQiA-oqdBhDfARIsAO0TrGFJxoaJ6qyEwYo_tqCmD9QYPnYJ3mhDOAUaVEpOtX2tcNSFEalrbLIaApMYEALw_wcB) et [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40)).
+- Nous avons pu offrir à l'utilisateur le choix d'avoir le site en light ou en dark mode pour prévenir, ou du moins ralentir, la fatigue des yeux.
+* Grâce à notre application web déployée directement avec GitHub, elle est accessible au plus grand nombre, ce qui était justement le but : application dédiée aux passionnés et aux curieux.
+- 
+
+### Préparation des données
+
+
+
+## Liste des outils utilisées
+
+Développement de l'application :
+
+* HTML5
+* JavaScript
+* CSS
+* Bootstrap 5
+
+Aide pour application adaptée à tous :
+
+* [Extension Colorblindly](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg)
+* [Coloring for Colorblindness](https://davidmathlogic.com/colorblind)
+
+Préparation des données :
+
+* Python / Pandas / Jupyter
+* JavaScript
+
+Versioning & Déploiement :
+
+* GitHub
+
+Création du logo :
+
+* Adobe Photoshop CS6
 
 </div>
