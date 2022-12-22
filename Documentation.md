@@ -88,7 +88,7 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 Pour la troisième page, nous avons fait le choix de montrer les trains sur une carte également. Les trains en Suisse parcourent de longues distances, et les données des CFF contiennent également des trains traversant les frontières vers les 4 pays voisins, voir simplement des trains français ou allemand ne rentrant jamais sur le sol Suisse. Représenter ces déplacements sur une carte était donc le meilleur moyen de les visualiser de manière claire et concise.
 
-Sur une carte cela donne également une excellente idée de l'étendue du réseau ferroviaire Suisse et de la manière dont il relie différentes régions et pays. Dans les heures de grandes affluences il est, par exemple, possible de deviner les grands axes de trains (ex: Genève <-> Zürich passant par Yverdon/Neuchâtel, ou Lausanne <-> St-Gall passant par Fribourg/Berne).
+Sur une carte cela donne également une excellente idée de l'étendue du réseau ferroviaire Suisse et de la manière dont il relie différentes régions et pays. Il est, par exemple, facile de deviner les axes le long desquels les trains évoluent (ex: Genève <-> Zürich passant par Yverdon/Neuchâtel, ou Lausanne <-> St-Gall passant par Fribourg/Berne).
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/58853802/209134933-ceb1f979-e413-4e6d-b1ed-0c49de0c6189.png" width="95%" />
