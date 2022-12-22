@@ -25,7 +25,7 @@ Personnes passionnées par les CFF, personnes curieuses des CFF.
 
 ### Intention
 
-L'objectif du projet est de mettre à disposition une plateforme en ligne, permettant d'obtenir des informations concernant les CFF. Elle permet aux usagers, aux passionnées comme aux curieux, de visualiser le système ferroviaire en Suisse et de s'y intéresser :
+L'objectif du projet est de mettre à disposition une plateforme en ligne, permettant d'obtenir des informations concernant les CFF. Elle permet  aux passionnées comme aux curieux, de visualiser le système ferroviaire en Suisse et de s'y intéresser :
 
 1. Tout d'abord, la première page montre de multiples informations concernant les train en Suisse. L'idée est de fournir d'entrée de jeu des "fun facts" permettant d'attirer l'attention et l'intérêt de l'utilisateur. De plus, bien qu'amusants et surprenants, ces faits permettent à l'utilisateur de s'informer très rapidement sur l'étendue du système ferroviaire en Suisse. Passionnées comme curieux, y trouveront leur compte.
 
