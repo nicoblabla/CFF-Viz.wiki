@@ -61,6 +61,14 @@ Pour améliorer la lisibilité des cartes Google Maps, certaines modifications o
 
 # 2. Améliorations
 
+## 2.1. Live Feed Data
 
+## 2.2. Plus de data
+
+## 2.3. Responsiveness
+
+## 2.4. Un peu gourmand
+
+## 2.5. Le changement de thème peut provoquer des bugs sur la map
 
 </div>
