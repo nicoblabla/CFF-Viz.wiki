@@ -4,8 +4,6 @@
 
 ## 1.1. Color Guidelines
 
-*Plus précisement sur les Slides 12, 20, 21, 22 et 23 du PDF InfoVisMSE_04.*
-
 L'objectif principal était de rendre le site le plus accessible possible pour tous les utilisateurs. Pour atteindre cet objectif, les cartes Google Maps ont été modifiées pour les rendre moins complexes et limité le nombre de couleurs utilisées. Les couleurs des lignes ont également été choisies de manière à s'adapter à un maximum de types de daltonisme. Pour ce faire, l'extension Chrome "Colorblindly" a été utilisée, permettant de simuler différents types de daltonisme sur une page web. Afin de sélectionner les couleurs les plus adaptées, un site web proposant différentes palettes de couleurs "colorblind friendly" a également été utilisé. Ce site est recensé dans la section "Références" du wiki. La taille des lignes varie en fonction du retard de la ligne, ce qui permet d'avoir un repère supplémentaire en plus de la couleur.
 
 Ci-dessous, la carte vue avec le type de daltonisme le plus commun, la deutéranomalie, grâce à Colorblindly. On remarque que les lignes sont toujours facilement reconnaisables.
@@ -16,13 +14,9 @@ Ci-dessous, la carte vue avec le type de daltonisme le plus commun, la deutéran
 
 ## 1.2. Typography Guidelines
 
-*Plus précisement sur les Slides 24, 27 et 28 du PDF InfoVisMSE_04.*
-
 Pour améliorer la lisibilité du site, une police sans-sérif a été choisie. Cette police présente des traits uniformes et est considérée comme plus lisible sur écran que les polices à empattements. Le texte est également toujours affiché en noir sur fond blanc ou en blanc sur fond noir (night mode), afin de maximiser la lisibilité et de réduire la fatigue oculaire. Ces choix visent à rendre l'expérience sur le site agréable et fluide pour tous les utilisateurs.
 
 ## 1.3. Preattentive processing & Gestalt Laws
-
-*Plus précisement sur les Slides 30, 31, 32 et 33 du PDF InfoVisMSE_04.*
 
 ### 1.3.1. Gestalt, loi de la continuation
 
