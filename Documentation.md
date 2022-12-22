@@ -117,11 +117,12 @@ Dès le départ nous nous sommes dirigées sur la création d'une application we
 * Nous avons pu offrir aux utilisateurs atteint de différents types de daltonismes, la possibilité d'apprécier quand notre application. Les couleurs ont été facilement personnalisées, grâce au CSS et à Bootstrap, et choisies d'après différentes ressources en la matière ([Extension Colorblindly](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg?authuser=1?authuser=1&gclid=Cj0KCQiA-oqdBhDfARIsAO0TrGFJxoaJ6qyEwYo_tqCmD9QYPnYJ3mhDOAUaVEpOtX2tcNSFEalrbLIaApMYEALw_wcB) et [Coloring for Colorblindness](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40)).
 - Nous avons pu offrir à l'utilisateur le choix d'avoir le site en light ou en dark mode pour prévenir, ou du moins ralentir, la fatigue des yeux.
 * Grâce à notre application web déployée directement avec GitHub, elle est accessible au plus grand nombre, ce qui était justement le but : application dédiée aux passionnés et aux curieux.
-- 
 
 ### Préparation des données
 
+Pour la préparation des données "statistiques" (sur les retards), nous avons utilisé la librairie Pandas en Python avec un Notebook Jupyter. Les moyennes des retards par lignes ou par stations et par tranche journalière ou tranche horaire, ont dû être calculé préalablement avant d'être utilisé. En effet, les données fournies par les CFF ne présentent aucune statistique de ce style. Nous avons du réaliser ces moyennes nous-mêmes et Python était pour nous le meilleur outil pour cela.
 
+Pour la préparation des données de visualisation des trains, nous avons simplement utilisé le JavaScript. Le Python aurait également fonctionné, mais il ne fallait ici que nettoyer des données, pas de statistiques plus ou moins "complexes" à réaliser. Il s'agissait d'extraire des informations de 4 jeux de données différents uniquement celles qui nous intéressent dans le cadre de notre application.
 
 ## Liste des outils utilisées
 
@@ -137,14 +138,14 @@ Aide pour application adaptée à tous :
 * [Extension Colorblindly](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg)
 * [Coloring for Colorblindness](https://davidmathlogic.com/colorblind)
 
+Versioning & Déploiement :
+
+* GitHub
+
 Préparation des données :
 
 * Python / Pandas / Jupyter
 * JavaScript
-
-Versioning & Déploiement :
-
-* GitHub
 
 Création du logo :
 
