@@ -63,11 +63,21 @@ Pour améliorer la lisibilité des cartes Google Maps, certaines modifications o
 
 ## 2.1. Live Feed Data
 
+Nous avons conscience que, pour une application dédiée à la visualisation de données de trains, il serait des plus pertinents de mettre régulièrement à jour les données sur les retards (toutes les 5mins grâce à l'API) et les données de la visualisation des trains (l'horaire des trains changent environ 4 à 5 fois par mois). Néanmoins, cela nécessitait une charge de travail supplémentaire conséquente en temps et en ressources. En effet :
+* L'API ne dispose pas d'une bonne documentation et il est donc relativement chronophage de la prendre en main. Nous avons essayé de l'utiliser un certain temps mais avons conclu que nous perdrions trop de temps.
+- Télécharger, compiler et stocker de nouvelles données de façons aussi fréquentes nécessitent des ressources de stockage et de calcul supplémentaires.
+
 ## 2.2. Plus de data
+
+Nous sommes également conscients qu'avoir plus de données sur les retards nous aurait permis d'avoir des statistiques sur les retards plus pertinentes : typiquement, nous aurions également pu proposé un filtre des retards par mois, en plus des jour et des heures. Malheureusement, les données de retards étant mises à disposition chaque jour pendant 24h, avant d'être remplacées par le jour suivant, nous n'avons pu récolté uniquement que les données depuis le lancement du projet (environ) jusqu'au jour de la présentation.
 
 ## 2.3. Responsiveness
 
+Ayant réalisé une application web (et donc accessible à tous types d'appareils), nous aurions aimé la rendre un peu plus responsive. Nous sommes conscients que l'application donne bien sur des appareils disposant d'un format d'image plus ou moins proche du 16:9. À partir de 1:1 et moins, seul la première page s'affiche correctement.
+
 ## 2.4. Un peu gourmand
+
+L'application demande 
 
 ## 2.5. Le changement de thème peut provoquer des bugs sur la map
 
