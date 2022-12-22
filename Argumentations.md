@@ -45,8 +45,8 @@ Quand le mode "Delay by station" est activé sur la page "CFF Delays", il est po
 Sur le logo de CFF-Viz, on peut y remarquer le principe de Good Figure de Gestalt. En effet, naturellement, l'oeil humain est capable de détecter et de séparer la paire de jumelles au centre de l'image, du reste du logo CFF.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/1577282/209217363-2a286ac3-1184-450f-a179-0fd772b3a301.png" width="20%" />
-<img src="https://user-images.githubusercontent.com/1577282/209218734-764d0c5f-9575-479a-a312-641778ff7291.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1577282/209217363-2a286ac3-1184-450f-a179-0fd772b3a301.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/1577282/209218734-764d0c5f-9575-479a-a312-641778ff7291.png" width="30%" />
 </div>
 
 ## 1.4 Guidelines Générales (sorry peut pas être plus précis)
