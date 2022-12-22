@@ -75,7 +75,7 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 - La carte est interactive. Il est possible de zoomer et de se déplacer afin de l'explorer. De plus, passer le curseur au-dessu d'une ligne fait apparaître une fenêtre pop-up contenant des informations plus détaillées la concernant.
 
-- Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier les données affichés sur la carte. Deux types de retards sont proposés, par ligne et par station. Les retards peuvent ensuite être davantage filtrés 
+- Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier les données affichées sur la carte. Deux types de retards sont proposés, par ligne et par station. Les retards peuvent ensuite être filtrés par jour et par heure ou alors simplement afficher la totalité des données.
 
 
 ## Page 3 - Visualisation des trains
@@ -88,9 +88,12 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 ### Interaction
 
-```py
-# TODO
-```
+L'interaction est séparée entre deux zones principales, la carte et les contrôles.
+
+- La carte est interactive. Il est possible de zoomer et de se déplacer afin de l'explorer.
+
+- Les contrôles situé sur le côté droit de la carte permettent à l'utilisateur de modifier l'heure, la vitesse d'écoulement du temps ainsi que de filter les trains affichés. Le filtrage permet de trier les trains par type de train(IC, IR , S,...) ou par agences(CFF, BLS, TransN, ...) grâce à des checkbox dans deux listes déroulantes.
+
 
 </div>
 
