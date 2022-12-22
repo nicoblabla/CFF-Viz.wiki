@@ -67,7 +67,7 @@ L'interaction sur la page d’accueil est limitée au bouton permettant d'altern
 
 ### Représentation
 
-Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre aux utilisateurs de très facilement remarquer les zones géographiques où le plus de retards ou d'annulations de trains sont observés. Dès lors, la carte était pour nous la représentation la plus logique.
+Pour la deuxième page, nous avons fait le choix de représenter les informations sur une carte. Dès le départ, notre idée était de voir les retards aussi bien par lignes que par stations. Nous souhaitions également permettre de voir où les retards et les annulations sont les plus fréquents et pouvoir tirer des conclusions sur les facteurs qui peuvent y être liés, tels que la géographie de la Suisse (montagne, plaine, ville), les conditions météorologiques (neige, froid) ou autres raisons auxquels l'utilisateur pourrait penser. Dès lors, la carte était pour nous le moyen plus visuel et le plus facile à comprendre pour représenter ces informations.
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/58853802/209135268-19fad847-c0df-4347-8709-e702f08e7701.png" width="95%" />
@@ -86,9 +86,9 @@ L'interaction est séparée entre deux zones principales, la carte et les contr�
 
 ### Représentation
 
-```py
-# TODO
-```
+Pour la troisième page, nous avons fait le choix de montrer les trains sur une carte également. Les trains en Suisse parcourent de longues distances, et les données des CFF contiennent également des trains traversant les frontières vers les 4 pays voisins, voir simplement des trains français ou allemand ne rentrant jamais sur le sol Suisse. Représenter ces déplacements sur une carte était donc le meilleur moyen de les visualiser de manière claire et concise.
+
+Sur une carte cela donne également une excellente idée de l'étendue du réseau ferroviaire Suisse et de la manière dont il relie différentes régions et pays. Dans les heures de grandes affluences il est, par exemple, possible de deviner les grands axes de trains (ex: Genève <-> Zürich passant par Yverdon/Neuchâtel, ou Lausanne <-> St-Gall passant par Fribourg/Berne).
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/58853802/209134933-ceb1f979-e413-4e6d-b1ed-0c49de0c6189.png" width="95%" />
