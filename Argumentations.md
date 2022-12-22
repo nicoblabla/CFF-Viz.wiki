@@ -11,7 +11,7 @@
 
 *Plus précisement sur les Slides 12, 20, 21, 22 et 23 du PDF InfoVisMSE_04.*
 
-L'objectif principal était de rendre le site le plus accessible possible pour tous les utilisateurs. Pour atteindre cet objectif, les cartes Google Maps ont été modifiées pour les rendre moins complexes et limité le nombre de couleurs utilisées. Les couleurs des lignes ont également été choisies de manière à s'adapter à un maximum de types de daltonisme. Pour ce faire, l'extension Chrome "Colorblindly" a été utilisée, permettant de simuler différents types de daltonisme sur une page web. Afin de sélectionner les couleurs les plus adaptées, un site web proposant différentes palettes de couleurs "colorblind friendly" a également été utilisé. Ce site est recensé dans la section "Références" du wiki.
+L'objectif principal était de rendre le site le plus accessible possible pour tous les utilisateurs. Pour atteindre cet objectif, les cartes Google Maps ont été modifiées pour les rendre moins complexes et limité le nombre de couleurs utilisées. Les couleurs des lignes ont également été choisies de manière à s'adapter à un maximum de types de daltonisme. Pour ce faire, l'extension Chrome "Colorblindly" a été utilisée, permettant de simuler différents types de daltonisme sur une page web. Afin de sélectionner les couleurs les plus adaptées, un site web proposant différentes palettes de couleurs "colorblind friendly" a également été utilisé. Ce site est recensé dans la section "Références" du wiki. La taille des lignes varie en fonction du retard de la ligne, ce qui permet d'avoir un repère supplémentaire en plus de la couleur.
 
 ## 1.2. Typography Guidelines
 
