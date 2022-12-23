@@ -9,4 +9,4 @@
 
 - [**Extension Colorblindly**](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg?authuser=1?authuser=1&gclid=Cj0KCQiA-oqdBhDfARIsAO0TrGFJxoaJ6qyEwYo_tqCmD9QYPnYJ3mhDOAUaVEpOtX2tcNSFEalrbLIaApMYEALw_wcB)
 - [**Coloring for Colorblindness**](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40)
-- [**GitHub Pages, *Websites for you and your projects.***](https://pages.github.com/)
+- [**GitHub Pages. *Websites for you and your projects.***](https://pages.github.com/)
