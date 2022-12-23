@@ -28,6 +28,7 @@ Quand le mode "Delay by station" est activé sur la page "CFF Delays", il est po
 <img src="https://user-images.githubusercontent.com/58853802/209172056-ed759ae3-a796-4f98-88d2-23cfd51e9be3.png" width="95%" />
 </div>
 
+\
 **Delay by station :**
 
 <div align="center">
