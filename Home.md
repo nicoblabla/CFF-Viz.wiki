@@ -25,7 +25,7 @@ Minimum-Valuable-Project (MVP) :
 Nice-To-Have (NTH) :
 
 * Visualisation des magasins des gares ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/))
-* Visualisation des informations de trafic en DIRECT-LIVE-SUR-NRJ12-GUILLAUME-RADIO-2.0-CAUET ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/))
+* Visualisation des informations de trafic en direct ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/))
 
 # Démarche proposée
 
