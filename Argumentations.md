@@ -79,6 +79,6 @@ Ayant réalisé une application web (et donc accessible à tous types d'appareil
 
 ## 2.4. Un peu gourmand
 
-L'application peut demander pas mal de ressources pour visualiser les trains qui se déplacent sur la carte. Nous avons tout de même grandement amélioré les performances en ajoutant des filtres sur les types de trains et les agences, ainsi qu'en changeant la manière d'afficher les points. Néanmoins, nous sommes conscients que l'application pourrait gagner en optimisation.
+L'application peut demander pas mal de ressources pour visualiser les trains qui se déplacent sur la carte. Nous avons tout de même grandement amélioré les performances en ajoutant des filtres sur les types de trains et les agences, et surtout en changeant la manière dont on affichait les points (dessin directement sur le **canvas**, plutôt que sur la **map de Google**). Néanmoins, nous sommes conscients que l'application pourrait gagner en optimisation.
 
 </div>
