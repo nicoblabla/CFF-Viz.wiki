@@ -72,7 +72,7 @@ Nous avons conscience que, pour une application dédiée à la visualisation de 
 
 ## 2.2. Plus de data
 
-Nous sommes également conscients qu'avoir plus de données sur les retards nous aurait permis d'avoir des statistiques plus pertinentes sur les retards : typiquement, nous aurions également pu proposer un filtre des retards par mois, en plus des jours et des heures. Malheureusement, les données de retards étant mises à disposition chaque jour pendant 24 heures avant d'être remplacées par le jour suivant, nous n'avons pu récolter que les données depuis le lancement du projet (environ) jusqu'au jour de la présentation.
+Nous sommes également conscients qu'avoir plus de données sur les retards nous aurait permis d'avoir des statistiques plus pertinentes sur les retards : typiquement, nous aurions également pu proposer un filtre des retards par mois, en plus des jours et des heures. Malheureusement, les données de retards étant mises à disposition chaque jour pendant 24 heures avant d'être remplacées par le jour suivant, nous n'avons pu récolter que les données depuis le lancement du projet (environ) jusqu'au jour de la présentation (donc celle du 22 décembre).
 
 ## 2.3. Responsiveness
 
