@@ -50,7 +50,7 @@ Pour améliorer la lisibilité des cartes Google Maps, certaines modifications o
 
 ## 1.5. F
 
-On sait que l’œil humain lis plus naturellement des textes séparés en plusieurs petits paragraphes, que des longs textes (voir : [**Improving Website Scannability for UX Design Success**](https://xd.adobe.com/ideas/process/user-testing/process-user-testing-website-scannability-for-ux/)).
+On sait (voir : [**Improving Website Scannability for UX Design Success**](https://xd.adobe.com/ideas/process/user-testing/process-user-testing-website-scannability-for-ux/)) que l’œil humain lit plus naturellement des textes séparés en plusieurs petits paragraphes, que des longs textes.
 
 C'est pourquoi les textes d'explication des 2 pages ont été formaté selon cette logique :
 
