@@ -1,7 +1,4 @@
-**(Juste pour passer en revu, à la fin du projet, les points importants à ne pas rater et qui font gagner beaucoup de points.)**
-
-# Préparation du projet
-***(En gros les points qu'il nous a été demandés de remplir sur Moodle.)***
+# 1. Préparation du projet
 
 |Tâches|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
@@ -10,8 +7,8 @@
 |3. Choix des données| - | ✔️ |
 |4. Descriptif du projet| - | ✔️ |
 
-# Déliverables
-***(En gros ce qu'il nous est demandé de rendre à la fin du projet.)***
+# 2. Déliverables
+
 |Déliverables|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
 |1. Le projet| - | ❌ |
@@ -20,8 +17,7 @@
 |4. La documentation|chez nous sur le Wiki directement| ✔️ |
 
 
-# Mise en pratique des concepts vus en cours
-***(Car on va devoir justifier de tout ce qu'on implémente.)***
+# 3. Mise en pratique des concepts vus en cours
 
 |Concepts|Informations supplémentaires *(Facultatif)*|Fait ?|
 |--------|-------------------------------------------|------|
