@@ -1,6 +1,6 @@
 # 1. La présentation
 
-- [**CFF-VIZ (pdf)**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf)
+- [**CFF-VIZ [pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf)
 
 # 2. Données
 
