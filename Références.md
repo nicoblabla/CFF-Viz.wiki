@@ -9,7 +9,7 @@
 
 - [**Extension Colorblindly**](https://chrome.google.com/webstore/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg?authuser=1?authuser=1&gclid=Cj0KCQiA-oqdBhDfARIsAO0TrGFJxoaJ6qyEwYo_tqCmD9QYPnYJ3mhDOAUaVEpOtX2tcNSFEalrbLIaApMYEALw_wcB)
 - [**Coloring for Colorblindness**](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40)
-- [**Improving Website Scannability for UX Design Success**](https://xd.adobe.com/ideas/process/user-testing/process-user-testing-website-scannability-for-ux/)
+- [**Improving Website Scannability for UX Design Success (F)**](https://xd.adobe.com/ideas/process/user-testing/process-user-testing-website-scannability-for-ux/)
 
 # 3. Autress
 
