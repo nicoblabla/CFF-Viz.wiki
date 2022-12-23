@@ -12,6 +12,8 @@ Ci-dessous, la carte vue avec le type de daltonisme le plus commun, la deutéran
 <img src="https://user-images.githubusercontent.com/58853802/209204613-80d4ed3b-a752-416b-80ca-b721a8a3e740.png" width="90%" />
 </div>
 
+De plus, la présence d'un light/dark-mode peut permettre à des personnes atteintes de daltonisme, et autres types de maladies de la vue, de pouvoir choisir le mode le plus adapté à leur problème.
+
 ## 1.2. Typography Guidelines
 
 Pour améliorer la lisibilité du site, une police sans-sérif a été choisie. Cette police présente des traits uniformes et est considérée comme plus lisible sur écran que les polices à empattements. Le texte est également toujours affiché en noir sur fond blanc ou en blanc sur fond noir (night mode), afin de maximiser la lisibilité et de réduire la fatigue oculaire. Ces choix visent à rendre l'expérience sur le site agréable et fluide pour tous les utilisateurs.
