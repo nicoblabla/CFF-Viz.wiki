@@ -5,11 +5,11 @@
 
 <div align="justify">
 
-# Contexte
+# 1. Contexte
 
 Dans le cadre du cours de visualisation de l'information du Master HES-SO, les étudiants sont amenées à réaliser un projet dans lequel ils doivent présenter visuellement un set arbitraire de données. Ce projet **doit** être **interactif** et avoir un **public cible** et un **objectif** qui soient **précis** et **clairement définis**.
 
-# But du projet
+# 2. But du projet
 
 Minimum-Valuable-Project (MVP) :
 
@@ -27,7 +27,7 @@ Nice-To-Have (NTH) :
 * Visualisation des magasins des gares ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/offnungszeiten-shops/information/))
 * Visualisation des informations de trafic en direct ([**données _data.sbb_**](https://data.sbb.ch/explore/dataset/rail-traffic-information/information/))
 
-# Démarche proposée
+# 3. Démarche proposée
 
 Le travail sera organisé de la manière suivante :
 
@@ -53,7 +53,7 @@ Le travail sera organisé de la manière suivante :
   + Visualisation du trafic
   + **Tout en s'assurant, à chaque étape du développement, que les concepts vus en classe sont toujours respectés**
 
-# Liens
+# 4. Liens
 
 - [**CFF-VIZ [.pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf)
 * [**Argumentations**](Argumentations)
