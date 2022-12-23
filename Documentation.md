@@ -1,7 +1,7 @@
 # 1. Deliverables
 
 * La présentation peut directement être trouvé ici : [**CFF-VIZ [.pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf) !
-* Le projet peut être trouvé ici : [**Déployé avec GitHub Pages**](https://nicoblabla.github.io/CFF-Viz/)
+* Le projet peut être trouvé ici : [**Déployé avec GitHub Pages**](https://nicoblabla.github.io/CFF-Viz/) !
 
 # 2. Choix des données
 
