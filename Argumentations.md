@@ -40,8 +40,8 @@ Quand le mode "Delay by station" est activé sur la page "CFF Delays", il est po
 Sur le logo de CFF-Viz, on peut y remarquer le principe de Good Figure de Gestalt. En effet, naturellement, l'oeil humain est capable de détecter et de séparer la paire de jumelles au centre de l'image, du reste du logo CFF.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/1577282/209217363-2a286ac3-1184-450f-a179-0fd772b3a301.png" width="40%" />
-<img src="https://user-images.githubusercontent.com/1577282/209218734-764d0c5f-9575-479a-a312-641778ff7291.png" width="40%" />
+<img src="https://user-images.githubusercontent.com/1577282/209217363-2a286ac3-1184-450f-a179-0fd772b3a301.png" width="35%" />
+<img src="https://user-images.githubusercontent.com/1577282/209218734-764d0c5f-9575-479a-a312-641778ff7291.png" width="35%" />
 </div>
 
 ## 1.4 Simplify
@@ -55,8 +55,8 @@ On sait que l’œil humain lis plus naturellement des textes séparés en plusi
 C'est pourquoi les textes d'explication des 2 pages ont été formaté selon cette logique :
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/1577282/209345579-7d577090-d4f8-4aef-bf09-b8811973a9a1.png" width="30%" />
-<img src="https://user-images.githubusercontent.com/1577282/209345651-e22064cc-059d-4e49-9f6c-b9c636bb9afe.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/1577282/209345579-7d577090-d4f8-4aef-bf09-b8811973a9a1.png" width="40%" />
+<img src="https://user-images.githubusercontent.com/1577282/209345651-e22064cc-059d-4e49-9f6c-b9c636bb9afe.png" width="40%" />
 </div>
 
 # 2. Améliorations
