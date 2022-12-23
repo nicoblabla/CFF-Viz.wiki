@@ -11,8 +11,8 @@
 
 |Déliverables|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
-|1. Le projet|le github quoi| ✔️ |
-|2. Les slides de la présentation| - | ✔️ |
+|1. Le projet|c'est le github en gros| ✔️ |
+|2. Les slides de la présentation|mise à disposition sur le Wiki| ✔️ |
 |3. L'argumentation des choix|chez nous sur le Wiki directement| ✔️ |
 |4. La documentation|chez nous sur le Wiki directement| ✔️ |
 |5. Le déploiement|directement avec GitHub Pages| ✔️ |
