@@ -11,10 +11,11 @@
 
 |Déliverables|Informations supplémentaires *(Facultatif)*|Fait ?|
 |------|-------------------------------------------|------|
-|1. Le projet| - | ❌ |
-|2. Les slides de la présentation| - | ❌ |
-|3. L'argumentation des choix|chez nous sur le Wiki directement| ❌ |
+|1. Le projet|le github quoi| ✔️ |
+|2. Les slides de la présentation| - | ✔️ |
+|3. L'argumentation des choix|chez nous sur le Wiki directement| ✔️ |
 |4. La documentation|chez nous sur le Wiki directement| ✔️ |
+|5. Le déploiement|directement avec GitHub Pages| ✔️ |
 
 
 # 3. Mise en pratique des concepts vus en cours
@@ -24,6 +25,7 @@
 |Color Guidelines|daltonisme, contraste, readability et plus| ✔️ |
 |Typography Guidelines|fonts, symbols, serifs et plus| ✔️ |
 |Preattentive processing & Gestalt Laws|principes sur la perception visuelle humaine| ✔️ |
-|F| - | ❌ |
+|Simplify|ce qui n'a pas d'utilité pure, n'a pas lieu d'exister| ✔️ |
+|F|l’œil humain lit naturellement, plus volontiers, les textes séparés en plusieurs paragraphes| ✔️ |
 
 _**Important :**_ Lorsqu'un concept est mis en place selon nous, ne pas oublier de mettre à jour la page des [**Argumentations**](Argumentations).
