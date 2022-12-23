@@ -1,6 +1,6 @@
 # 1. Nos slides de présentation
 
-La présentation peut directement être trouvé ici : [**CFF-VIZ (pdf)**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf) !
+La présentation peut directement être trouvé ici : [**CFF-VIZ [.pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf) !
 
 # 2. Choix des données
 
