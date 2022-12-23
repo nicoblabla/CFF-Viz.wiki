@@ -55,7 +55,7 @@ Le travail sera organisé de la manière suivante :
 
 # Liens
 
-[**CFF-VIZ [.pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf)
+* [**CFF-VIZ [.pdf]**](https://github.com/nicoblabla/CFF-Viz/files/10296027/CFF-VIZ.pdf)
 * [**Documentations**](Documentations)
 * [**Argumentations**](Argumentations)
 * [**Points importants**](Points-importants)
