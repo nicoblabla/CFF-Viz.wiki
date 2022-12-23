@@ -44,23 +44,20 @@ Sur le logo de CFF-Viz, on peut y remarquer le principe de Good Figure de Gestal
 <img src="https://user-images.githubusercontent.com/1577282/209218734-764d0c5f-9575-479a-a312-641778ff7291.png" width="30%" />
 </div>
 
-## 1.4 Guidelines Générales (sorry peut pas être plus précis)
-
-### Simplify
+## 1.4 Simplify
 
 Pour améliorer la lisibilité des cartes Google Maps, certaines modifications ont été apportées afin de retirer les éléments inutiles à l'application (points d'intérêts, routes, etc...) et de ne conserver que le strict nécessaire (frontières, régions, noms de villes, etc...). Cela permet de rendre les cartes plus claires et plus faciles à comprendre pour les utilisateurs.
 
-## 1.5. Graphic Semiology *(Optional)*
+## 1.5. F
 
-*Plus précisement sur les Slides 34, 35 et 36 du PDF InfoVisMSE_04.*
+On sait que l’œil humain lis plus naturellement des textes séparés en plusieurs petits paragraphes, que des longs textes (voir : [**Improving Website Scannability for UX Design Success**](https://xd.adobe.com/ideas/process/user-testing/process-user-testing-website-scannability-for-ux/)).
 
-// TODO
+C'est pourquoi les textes d'explication des 2 pages ont été formaté selon cette logique :
 
-## 1.6. Data Mapping/-Ink ratio/Density & Lie Factor (Super optional)
-
-*Plus précisement sur les Slides 37 à 44 du PDF InfoVisMSE_04.*
-
-// TODO
+<div align="center">
+<img src="https://user-images.githubusercontent.com/1577282/209345579-7d577090-d4f8-4aef-bf09-b8811973a9a1.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/1577282/209345651-e22064cc-059d-4e49-9f6c-b9c636bb9afe.png" width="30%" />
+</div>
 
 # 2. Améliorations
 
